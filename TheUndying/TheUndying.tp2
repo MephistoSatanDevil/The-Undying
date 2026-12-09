@@ -58,6 +58,10 @@ LANGUAGE ~english~
          ~english~
          ~TheUndying/Languages/english/setup.tra~
 
+LANGUAGE ~Schinese~
+         ~schinese~
+         ~TheUndying/Languages/schinese/setup.tra~
+
 LANGUAGE ~german~
          ~german~
          ~TheUndying/Languages/german/setup.tra~
